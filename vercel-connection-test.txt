@@ -1,0 +1,6 @@
+Vercel connection test - pushed via GitHub -> Vercel git integration
+=====================================================================
+Date (UTC+8): 2026-12-13
+Pushed by: Z.ai assistant
+Purpose: this commit should trigger a deployment attempt on the
+"peaceful-llm" Vercel project. Safe to revert/delete.
